@@ -12,7 +12,7 @@ This project demonstrates a **Smart Room Automation System** built purely using 
     * **Light Bulb:** Automatically turns on when access is granted AND motion is detected.
     * **Air Conditioner:** Activates only when access is granted, motion is detected, AND the room temperature is high.
 * **Hardware-Level Security:** Uses robust combinational logic to eliminate analog noise and firmware vulnerabilities.
-![Circuit Diagram](Circuit%20diagram.png)
+![Circuit Diagram](Circuit%20Diagram.png)
 ## System Logic & Components
 The system functions through sequential validation steps:
 1.  **Data Comparison:** Input bits are verified against stored bits via XOR gates inverted into XNOR functions (`SN74HC86N` and `SN74HC04N`).
