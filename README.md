@@ -1,6 +1,6 @@
 # Smart Room Automation System Using Digital Logic
 
-A microcontroller-free, hardware-based digital automation and security system designed to control room appliances and manage secure entry using combinational logic gates.
+A microcontroller free, hardware based digital automation and security system designed to control room appliances and manage secure entry using combinational logic gates.
 
 ## Project Overview
 This project demonstrates a **Smart Room Automation System** built purely using digital logic ICs, eliminating the need for a programmable microcontroller. It integrates a 3-digit binary password security lock with environmental control circuits to safely manage room access and improve energy efficiency.
@@ -12,7 +12,7 @@ This project demonstrates a **Smart Room Automation System** built purely using 
     * **Light Bulb:** Automatically turns on when access is granted AND motion is detected.
     * **Air Conditioner:** Activates only when access is granted, motion is detected, AND the room temperature is high.
 * **Hardware-Level Security:** Uses robust combinational logic to eliminate analog noise and firmware vulnerabilities.
-
+![Circuit Diagram](Circuit%20diagram.png)
 ## System Logic & Components
 The system functions through sequential validation steps:
 1.  **Data Comparison:** Input bits are verified against stored bits via XOR gates inverted into XNOR functions (`SN74HC86N` and `SN74HC04N`).
@@ -30,5 +30,3 @@ The system functions through sequential validation steps:
 * **Variable Delay:** Re-integrating a 555 Timer circuit to keep the light bulb on for a designated duration after motion stops.
 * **Attempt Counter:** Incorporating a JK Flip-Flop circuit to count incorrect password attempts and trigger a security lockout alarm.
 
----
-*Developed as an Open-Ended Laboratory Project for **ECE 2104: Digital Electronics and Logic Circuits Laboratory**, Department of Electronics and Communication Engineering, Khulna University of Engineering & Technology (KUET).*
